@@ -1,4 +1,4 @@
-## **Welcome to the classes menu.**
+## ***Welcome to the classes menu***
 To pick a class, use the command _!char create [name] [gender] [class]_. Example would be: !char create Niz male warrior 
 You can only have one character at the time and in order to create a new one, you can delete the previous with the command: _!char kill_
 
