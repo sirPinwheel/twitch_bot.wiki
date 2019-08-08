@@ -1,5 +1,5 @@
 ## ***Welcome to the classes menu***
-To pick a class, use the command _!char create [name] [gender] [class]_. Example would be: _!char create Niz male warrior_ 
+To pick a class, use the command _!char create [name] [gender] [class]_. Example would be: _!char create Niz male viking_ 
 You can only have one character at the time and in order to create a new one, you can delete the previous with the command: _!char kill_
 
 ### **Classes**
